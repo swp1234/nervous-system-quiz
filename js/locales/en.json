@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "title": "What's Your Nervous System State? Polyvagal Theory Quiz | DopaBrain",
+    "description": "Discover your dominant nervous system state with this free 15-question polyvagal theory quiz. Learn if you're in Ventral Vagal (safe), Sympathetic (fight/flight), or Dorsal Vagal (freeze) mode — and get personalized regulation techniques."
+  },
+  "app": {
+    "title": "Nervous System Quiz",
+    "subtitle": "Polyvagal Theory · 15 Questions"
+  },
+  "accessibility": {
+    "skipMain": "Skip to main content"
+  },
+  "intro": {
+    "heroTitle": "What's Your Nervous System State?",
+    "desc": "Based on Polyvagal Theory, your body's nervous system operates in 3 distinct states. Discover yours in 5 minutes.",
+    "chip1": "15 Questions",
+    "chip2": "~5 min",
+    "chip3": "3 States",
+    "stateVentral": "Ventral Vagal",
+    "stateVentralDesc": "Safe, connected, and resilient",
+    "stateSympathetic": "Sympathetic",
+    "stateSympatheticDesc": "Activated, alert, on guard",
+    "stateDorsal": "Dorsal Vagal",
+    "stateDorsalDesc": "Withdrawn, frozen, depleted",
+    "disclaimer": "This quiz is for self-awareness only. It is not a clinical diagnosis.",
+    "start": "Start Quiz"
+  },
+  "quiz": {
+    "question": "Question",
+    "of": "of"
+  },
+  "q1": {
+    "text": "When something stressful happens, your first reaction is...",
+    "optA": "Take a breath and think it through calmly",
+    "optB": "Heart races, feel an urgent need to act",
+    "optC": "Go blank, feel disconnected or numb"
+  },
+  "q2": {
+    "text": "In social situations, you usually feel...",
+    "optA": "Curious, warm, and open to connection",
+    "optB": "Alert and scanning for potential problems",
+    "optC": "Absent, numb, or like you're watching from far away"
+  },
+  "q3": {
+    "text": "Your sleep patterns are mostly...",
+    "optA": "Restful — you wake feeling refreshed",
+    "optB": "Light sleep with a racing mind",
+    "optC": "Heavy sleep that's hard to wake from"
+  },
+  "q4": {
+    "text": "When you disagree with someone, you tend to...",
+    "optA": "Express your perspective calmly and listen",
+    "optB": "Get defensive or escalate quickly",
+    "optC": "Shut down, go quiet, or avoid the conversation"
+  },
+  "q5": {
+    "text": "Your digestive system...",
+    "optA": "Works well and feels comfortable",
+    "optB": "Gets upset or cramped when stressed",
+    "optC": "Feels sluggish or barely noticeable"
+  },
+  "q6": {
+    "text": "Your energy level through the day is...",
+    "optA": "Steady and available when needed",
+    "optB": "Peaks and crashes unpredictably",
+    "optC": "Chronically low — everything feels heavy"
+  },
+  "q7": {
+    "text": "When asked to do something new or challenging, you feel...",
+    "optA": "Open to trying and curious about the outcome",
+    "optB": "Anxious and worried about failing",
+    "optC": "Too exhausted or empty to bother"
+  },
+  "q8": {
+    "text": "When you're under stress, your voice sounds...",
+    "optA": "Warm and even — you stay articulate",
+    "optB": "Tense or louder than usual",
+    "optC": "Flat, monotone, or barely audible"
+  },
+  "q9": {
+    "text": "You tend to deal with conflict by...",
+    "optA": "Staying present and working toward resolution",
+    "optB": "Fighting, arguing, or fleeing the situation",
+    "optC": "Freezing, dissociating, or going emotionally blank"
+  },
+  "q10": {
+    "text": "Your breathing is usually...",
+    "optA": "Full, deep, and easy",
+    "optB": "Shallow and chest-tight",
+    "optC": "Barely noticeable — almost like you hold your breath"
+  },
+  "q11": {
+    "text": "Around people you trust, you feel...",
+    "optA": "Genuinely relaxed and yourself",
+    "optB": "Still somewhat on guard",
+    "optC": "Going through the motions without really connecting"
+  },
+  "q12": {
+    "text": "After a hard day, you typically...",
+    "optA": "Decompress and recover within a few hours",
+    "optB": "Stay wired and wound up for hours",
+    "optC": "Crash completely and can't do anything"
+  },
+  "q13": {
+    "text": "When you make a mistake, you...",
+    "optA": "Acknowledge it, learn from it, and move on",
+    "optB": "Ruminate, get angry at yourself, or fixate",
+    "optC": "Feel nothing, give up, or become indifferent"
+  },
+  "q14": {
+    "text": "Your facial expressions tend to...",
+    "optA": "Feel natural, responsive, and expressive",
+    "optB": "Feel tight, forced, or strained",
+    "optC": "Feel hard to animate or like a mask"
+  },
+  "q15": {
+    "text": "Your sense of connection to others right now is...",
+    "optA": "Strong — you feel seen and part of something",
+    "optB": "Strained — connections feel effortful or tense",
+    "optC": "Absent — you feel isolated or invisible"
+  },
+  "result": {
+    "yourState": "Your Nervous System State",
+    "scoreBreakdown": "Score Breakdown",
+    "physicalSigns": "Physical Signs You May Recognize",
+    "regulationTips": "Regulation Techniques for You",
+    "retry": "Retake the Quiz",
+    "moreTests": "Explore More Tests",
+    "percentileStat": "You share this state profile with <strong>{percent}%</strong> of people today",
+    "ventral": {
+      "name": "Ventral Vagal",
+      "headline": "Your Nervous System Is in Safe Mode",
+      "emoji": "🌿",
+      "desc": "You're operating from a place of safety, connection, and resilience. Your nervous system's social engagement system is active — you can connect, communicate, and regulate with relative ease.",
+      "sign1": "Voice feels warm and expressive",
+      "sign2": "Easy eye contact and genuine smiling",
+      "sign3": "Breathing is full and comfortable",
+      "sign4": "Digestion feels settled and regular",
+      "sign5": "You feel present and engaged with life",
+      "tip1": "Maintain meaningful social connection — it feeds your ventral state",
+      "tip2": "Practice daily gratitude to reinforce your sense of safety",
+      "tip3": "Try extended exhale breathing (4 in, 6 out) to deepen regulation",
+      "tip4": "Engage in creative outlets — art, music, writing — to express aliveness"
+    },
+    "sympathetic": {
+      "name": "Sympathetic",
+      "headline": "Your Nervous System Is in Protect Mode",
+      "emoji": "⚡",
+      "desc": "Your nervous system is activated and mobilized for protection. This fight-or-flight state is normal under real threat, but if chronic, it depletes your body and relationships over time.",
+      "sign1": "Racing heart or elevated resting heart rate",
+      "sign2": "Muscle tension, jaw clenching, or restlessness",
+      "sign3": "Shallow, chest-tight breathing",
+      "sign4": "Digestive upset, IBS symptoms, or gut tension",
+      "sign5": "Feeling constantly on alert or jumpy",
+      "tip1": "Try box breathing: 4 counts in, hold 4, out 4, hold 4 — repeat 4 times",
+      "tip2": "Splash cold water on your face to activate the dive reflex and calm your heart",
+      "tip3": "Vigorous physical exercise — run, shake your body — to discharge the mobilized energy",
+      "tip4": "Vagal toning: hum, gargle, or sing loudly to stimulate your vagus nerve"
+    },
+    "dorsal": {
+      "name": "Dorsal Vagal",
+      "headline": "Your Nervous System Is in Shutdown Mode",
+      "emoji": "🌑",
+      "desc": "Your nervous system has shifted into freeze and conservation. This dorsal vagal collapse is a protective response to overwhelm — your body is trying to protect you by going offline.",
+      "sign1": "Heavy fatigue or chronic exhaustion",
+      "sign2": "Emotional numbness or feeling empty inside",
+      "sign3": "Difficulty making decisions or feeling motivated",
+      "sign4": "Disconnection from your body or surroundings",
+      "sign5": "Flat affect — difficulty expressing or feeling emotions",
+      "tip1": "Start with gentle, slow movement — a short walk, gentle stretching — to re-engage your body",
+      "tip2": "Take a warm shower or bath and focus on the physical sensation to ground yourself",
+      "tip3": "Hum, sing, or chant — even quietly — to activate the social engagement pathway",
+      "tip4": "Practice titrated social contact: brief, safe interactions before longer ones"
+    }
+  },
+  "share": {
+    "copy": "Copy Link",
+    "copied": "Copied!",
+    "twitterText": "I just took the Polyvagal Theory Nervous System Quiz. My state: {state} {emoji} — {headline}. Discover yours:"
+  },
+  "related": {
+    "eqTest": "EQ Test",
+    "hspTest": "HSP Test",
+    "stressCheck": "Stress Check",
+    "attachmentStyle": "Attachment Style",
+    "burnoutTest": "Burnout Test",
+    "anxietyType": "Anxiety Type",
+    "innerChild": "Inner Child Test",
+    "traumaResponse": "Trauma Response"
+  }
+}
